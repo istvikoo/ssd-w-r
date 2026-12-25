@@ -3,6 +3,7 @@
 A tiny native macOS app that shows how much data has been written to and read from your SSD over its lifetime.
 
 - **Written**: total data written, in TB
+- **Change**: how much was written since you last opened the app (shown from the second launch on)
 - **Read**: total data read, in TB
 - **Wear**: the percentage of rated endurance used, as reported by the drive
 
