@@ -17,7 +17,7 @@ cat > $app/Contents/Info.plist <<'P'
 <key>CFBundleIdentifier</key><string>local.ssdhealth</string>
 <key>CFBundleName</key><string>SSDHealth</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
 <key>LSMinimumSystemVersion</key><string>13.0</string>
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>
