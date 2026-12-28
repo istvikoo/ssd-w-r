@@ -41,6 +41,8 @@ int readSSDStats(SSDStats *out) {
 
     out->unitsRead = data.DATA_UNITS_READ[0];
     out->unitsWritten = data.DATA_UNITS_WRITTEN[0];
+    out->mediaErrors = data.MEDIA_ERRORS[0];
     out->percentUsed = data.PERCENTAGE_USED;
+    out->criticalWarning = data.CRITICAL_WARNING;
     return 0;
 }

@@ -2,12 +2,13 @@
 
 A tiny native macOS app that shows how much data has been written to and read from your SSD over its lifetime.
 
-<img src="screenshot.png" width="432" alt="SSD W/R window showing 16.457 TB written, 41.881 TB read and 0% wear">
+<img src="screenshot.png" width="432" alt="SSD W/R window showing 16.645 TB written, 42.369 TB read, 0% wear and no problems reported">
 
 - **Written**: total data written, in TB
-- **Change**: how much was written since you last opened the app (shown from the second launch on)
+- **Change**: how much was written over about the last week (shown from the second launch on). The app saves one reading per day, only on days you open it, so the exact starting date is shown next to the number
 - **Read**: total data read, in TB
 - **Wear**: the percentage of rated endurance used, as reported by the drive
+- **Status**: critical warnings and media errors reported by the drive, or "No problems reported"
 
 The app reads the values once when you open it, and quits when you close the window. Nothing runs in the background. It needs no admin password and has no third-party dependencies.
 
